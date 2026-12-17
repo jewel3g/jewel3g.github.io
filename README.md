@@ -35,6 +35,18 @@ Germany-based electronics engineer focused on aerospace electronics, mixed-signa
 | [IoT Data Acquisition](https://github.com/jewel3g/IoT-Data-Acquisition-Visualization) | Measurement and visualization |
 | [MPPT Solar Inverter](https://github.com/jewel3g/MPPT_Solar_Inverter) | Power electronics |
 
+## Independent aerospace and UAV research
+
+| Project | Status |
+|---|---|
+| Autonomous aerial object detection and tracking | Research proposal |
+| Hybrid VTOL UAV | Concept study |
+| Drone24G — MIMO radar | Preliminary design study |
+| FPGA-based UAV electronics | Design study |
+| Interceptor concept | Unverified conceptual reference only |
+
+[View aerospace and UAV research summaries](docs/aerospace-research.md). No completed flight hardware, experimental performance or certification is claimed.
+
 ## Education
 
 - B.Sc. Electrical & Electronics Engineering, Daffodil International University, 2015–2019.
