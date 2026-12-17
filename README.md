@@ -47,6 +47,10 @@ Germany-based electronics engineer focused on aerospace electronics, mixed-signa
 
 [View aerospace and UAV research summaries](docs/aerospace-research.md). No completed flight hardware, experimental performance or certification is claimed.
 
+## Historical engineering projects (2016–2022)
+
+[Project archive](docs/historical-projects-2016-2022.md) — 13 CV and correspondence project entries, 11 additional references, historical achievements and evidence limitations. [New educational examples and tests](docs/historical-projects/README.md).
+
 ## Education
 
 - B.Sc. Electrical & Electronics Engineering, Daffodil International University, 2015–2019.
