@@ -13,7 +13,7 @@ Germany-based electronics engineer focused on aerospace electronics, mixed-signa
 | Solarnative GmbH | Embedded System Developer | Mar 2023–Feb 2024 |
 | Robert Bosch GmbH | Associate Software Engineer | Sep–Nov 2022 |
 | Code 19 | IoT Engineer | Jan–Aug 2022 |
-| Sigmatech | Electronics Engineer | Jan–Jul 2020 |
+| Sigma Tech BD | Embedded Hardware & Board Engineer | Nov 2018–Jul 2022 |
 
 ## Technical expertise
 
